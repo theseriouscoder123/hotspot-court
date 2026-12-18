@@ -34,9 +34,9 @@
 - ✅ Turn **off** Automatic Analysis: Administration → Analysis Method
 - ✅ Leave the quality gate at the default. The rules forbid changing or weakening it.
 
-## 5. Tirion ↔ SonarQube ("Vortex")
-- ⬜ In Tirion: `/config vortex`, then connect to SonarQube Cloud with the same organization and the `hotspot-court` project
-- ⬜ Check it with `tirion vortex status` (exit code 0 means ready)
+## 5. Tirion ↔ SonarQube
+- ❌ **Vortex is not available on the Free plan.** It's a paid add-on (Enterprise or annual Team plan). A Tirion maintainer confirmed in [tirion discussion #4](https://github.com/tirioncode/tirion/discussions/4) that Night Shift participants can't get it, and that Tirion works normally without it. Leave the `TIRION_VORTEX_*` env vars unset.
+- ⬜ Instead, add the free **SonarQube MCP server** in Tirion: `/config mcp-servers`, then **Add SonarQube**, region **EU**, organization `theseriouscoder123`. For headless runs, use a SonarQube **user** token (`tirion mcp add ... --user`).
 
 ## 6. Decisions for you (we'll settle these when we plan)
 - ⬜ **Model provider** for the agents (and for Tirion). See the note below.
