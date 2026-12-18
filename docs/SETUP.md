@@ -25,14 +25,14 @@
 
 ## 4. SonarQube Cloud (this repo's quality gate)
 - ✅ Signed up; organization `theseriouscoder123`, project `theseriouscoder123_hotspot-court`, gate: Sonar way (default)
-- ⬜ Import the `hotspot-court` repo. Choose **"With GitHub Actions"** (CI-based analysis), *not* Automatic Analysis. Our workflow also uploads test coverage, which the gate checks on new code.
-- ⬜ Copy the token SonarQube gives you and add it as a GitHub repo secret named `SONAR_TOKEN`:
+- ✅ Import the `hotspot-court` repo. Choose **"With GitHub Actions"** (CI-based analysis), *not* Automatic Analysis. Our workflow also uploads test coverage, which the gate checks on new code.
+- ✅ `SONAR_TOKEN` repo secret set. CI scan passes and the **quality gate is green** (Sonar way):
   ```powershell
   gh secret set SONAR_TOKEN
   ```
 - ✅ Organization and project keys set in `sonar-project.properties`
-- ⬜ Turn **off** Automatic Analysis: Administration → Analysis Method (it's on now, and the CI scan fails while it is)
-- ⬜ Leave the quality gate at the default. The rules forbid changing or weakening it.
+- ✅ Turn **off** Automatic Analysis: Administration → Analysis Method
+- ✅ Leave the quality gate at the default. The rules forbid changing or weakening it.
 
 ## 5. Tirion ↔ SonarQube ("Vortex")
 - ⬜ In Tirion: `/config vortex`, then connect to SonarQube Cloud with the same organization and the `hotspot-court` project
