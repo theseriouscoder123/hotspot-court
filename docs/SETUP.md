@@ -19,11 +19,8 @@
 - ✅ `docs/TIRION_PROMPT.md`: the first prompt to give Tirion
 
 ## 3. GitHub
-- ⬜ Run `gh auth login` (choose GitHub.com, then HTTPS, then log in with a web browser)
-- ⬜ Then create the **public** repo and push (I can do this once you're logged in):
-  ```powershell
-  gh repo create hotspot-court --public --source . --push
-  ```
+- ✅ Logged in with `gh auth login`
+- ✅ Public repo created and pushed: https://github.com/theseriouscoder123/hotspot-court
 - ⬜ Star https://github.com/future-agi/omega (needed for the HomeView draw)
 
 ## 4. SonarQube Cloud (this repo's quality gate)
